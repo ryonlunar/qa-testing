@@ -1,9 +1,9 @@
-package com.mailtest;
+package com.periplustest;
 
-import com.mailtest.pages.CartPage;
-import com.mailtest.pages.LoginPage;
-import com.mailtest.pages.ProductPage;
-import com.mailtest.pages.SearchResultsPage;
+import com.periplustest.pages.CartPage;
+import com.periplustest.pages.LoginPage;
+import com.periplustest.pages.ProductPage;
+import com.periplustest.pages.SearchResultsPage;
 import org.testng.Assert;
 import org.testng.ITestResult;
 import org.testng.SkipException;

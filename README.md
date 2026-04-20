@@ -74,6 +74,14 @@ Required variables:
 
 ## Run
 
+Go to the test project directory first:
+
+```bash
+cd periplus-test
+```
+
+### Windows PowerShell
+
 Run all test cases:
 
 ```bash
@@ -93,6 +101,34 @@ mvn --% test -Dtest=PeriplusCartTest#tc04MultipleProductsQtyChangeShouldUpdateTo
 mvn --% test -Dtest=PeriplusCartTest#tc05QuantityChangeShouldRecalculateTotalCorrectly
 mvn --% test -Dtest=PeriplusCartTest#tc06ProceedToCheckoutFromCart
 mvn --% test -Dtest=PeriplusCartTest#tc07ExcessiveQuantityShouldNotBeAccepted
+```
+
+### Ubuntu / Linux (bash)
+
+Run all test cases:
+
+```bash
+mvn test -DsuiteXmlFile=testng-all.xml
+```
+
+Run single case (method-specific). Note: quote the `-Dtest` value because `#` is a comment marker in bash.
+
+```bash
+mvn test "-Dtest=PeriplusCartTest#tc01AddFromProductPageQtyTwoShouldAppearAsTwoInCart"
+```
+
+### macOS (zsh/bash)
+
+Run all test cases:
+
+```bash
+mvn test -DsuiteXmlFile=testng-all.xml
+```
+
+Run single case (method-specific). Use quotes for the same `#` reason.
+
+```bash
+mvn test "-Dtest=PeriplusCartTest#tc01AddFromProductPageQtyTwoShouldAppearAsTwoInCart"
 ```
 
 Optional flags:

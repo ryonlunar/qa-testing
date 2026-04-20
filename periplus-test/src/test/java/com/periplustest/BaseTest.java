@@ -1,4 +1,4 @@
-package com.mailtest;
+package com.periplustest;
 
 import io.github.bonigarcia.wdm.WebDriverManager;
 import io.github.cdimascio.dotenv.Dotenv;

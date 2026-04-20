@@ -1,4 +1,4 @@
-package com.mailtest.pages;
+package com.periplustest.pages;
 
 import org.openqa.selenium.*;
 import org.openqa.selenium.support.ui.ExpectedConditions;

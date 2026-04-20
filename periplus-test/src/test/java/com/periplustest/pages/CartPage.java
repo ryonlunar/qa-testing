@@ -1,4 +1,4 @@
-package com.mailtest.pages;
+package com.periplustest.pages;
 
 import org.openqa.selenium.By;
 import org.openqa.selenium.JavascriptExecutor;

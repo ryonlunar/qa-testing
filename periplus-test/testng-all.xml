@@ -3,7 +3,7 @@
 <suite name="Periplus All Cart Tests" verbose="1" parallel="false" preserve-order="true">
     <test name="Cart Test Cases" preserve-order="true">
         <classes>
-            <class name="com.mailtest.PeriplusCartTest">
+            <class name="com.periplustest.PeriplusCartTest">
                 <methods>
                     <include name="tc01AddFromProductPageQtyTwoShouldAppearAsTwoInCart"/>
                     <include name="tc02IncreaseCartQtyShouldIncreaseTotalPrice"/>
